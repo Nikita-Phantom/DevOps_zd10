@@ -138,14 +138,22 @@
 
 <img width="681" height="329" alt="image" src="https://github.com/user-attachments/assets/135329f5-3dc0-4f27-9c02-eb7024833d2d" />
 
+Выносим имя сервера в переменные окружения для dev и prod
+
+<img width="1157" height="567" alt="image" src="https://github.com/user-attachments/assets/09eba047-e9f6-4556-b439-ff10dedcbfd1" />
+
+<img width="961" height="333" alt="image" src="https://github.com/user-attachments/assets/0df14354-e8c3-461f-993d-200a5853027f" />
+
+<img width="877" height="334" alt="image" src="https://github.com/user-attachments/assets/88565c9d-56ae-48c2-ae93-0feae57d7c83" />
 
 
+Пересобираем образ
+
+<img width="1191" height="980" alt="image" src="https://github.com/user-attachments/assets/48ae0bd3-c295-4668-b2ca-a14338e5896e" />
+
+<img width="500" height="249" alt="image" src="https://github.com/user-attachments/assets/a44d1839-a448-49b6-b8c4-b364c62e7cda" />
 
 
+проверяем
 
-
-
-
-
-
-
+<img width="928" height="91" alt="image" src="https://github.com/user-attachments/assets/737a5839-17c0-460d-b7c6-db08b8a0334d" />
