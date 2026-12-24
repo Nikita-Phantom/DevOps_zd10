@@ -4,7 +4,7 @@ labels:
     app: 'devops-course-2026'
 
 resources:
-- flask_service.yml
+- flask-service.yml
 - flask.yml
-- redis_service.yml
+- redis-service.yml
 - redis.yml
